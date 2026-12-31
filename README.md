@@ -1,16 +1,32 @@
-## Hi there 👋
+Dehah M’Seissa
 
-<!--
-**dehah2112/dehah2112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineering master's student at ISET Sfax (Tunisia), building reliable generative AI applications and full-stack web products.
 
-Here are some ideas to get you started:
+Looking for: an end-of-studies internship (PFE), January to July 2027 · Sfax, Tunisia Disponible pour un stage PFE de janvier à juillet 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio · LinkedIn · dehahimbeirick2112@gmail.com
+
+Featured projects
+rag-assistant
+
+A RAG assistant in Python (FastAPI, FAISS) that answers from documents, cites its sources and refuses out-of-scope questions. Evaluated on 23 questions: the right document ranks first in 15 of 17 cases, and 5 of 6 out-of-scope questions are refused. Falls back to a degraded mode with sources when the LLM is unavailable.
+
+mcp-support-server
+
+A read-only MCP server in Python with 3 tools, hashed access tokens, access scopes, personal-data masking and an audit log. Covered by 9 automated tests.
+
+eco-smart-classifier
+
+A text classification project (NLP) with TF-IDF, K-Means and PCA, served with FastAPI and Streamlit, experiments tracked with MLflow.
+
+Stack
+
+Generative AI: RAG, FAISS, LLM APIs, MCP, evaluation scripts
+Backend: Python (FastAPI, Django), Java (Spring Boot), PHP (Symfony), REST APIs, JWT
+Frontend: TypeScript, Next.js, Angular, Tailwind CSS
+Data: PostgreSQL, MySQL, Redis, pandas, scikit-learn
+Tools: Git, Docker, GitLab CI/CD, Jenkins, pytest
+
+Currently learning
+
+pgvector, LangGraph, n8n and Langfuse, to build and monitor AI agents on real projects.
