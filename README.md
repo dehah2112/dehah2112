@@ -21,6 +21,7 @@ A read-only MCP server in Python with 3 tools, hashed access tokens, access scop
 
 ### [eco-smart-classifier](https://github.com/dehah2112/eco-smart-classifier)
 A machine learning project (NLP, classification, regression, clustering) with a FastAPI service and a web interface. Experiments tracked with MLflow, data pipeline described with DVC, CI with GitHub Actions (lint, tests, Docker build).
+
 ---
 
 ## Stack
